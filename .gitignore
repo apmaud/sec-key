@@ -1,0 +1,12 @@
+build*/
+firmware/keys/
+__pycache__/
+host-tests/fuzz/corpus/
+host-tests/fuzz/crashes/
+*.pem
+dev_keys.h
+final.h
+*.uf2
+*.elf
+*.log
+labs/
