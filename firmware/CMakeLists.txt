@@ -25,3 +25,5 @@ pico_generate_pio_header(seckey ${CMAKE_CURRENT_LIST_DIR}/src/platform/ws2812.pi
 target_sources(seckey PRIVATE src/platform/led.c)
 target_link_libraries(seckey PRIVATE hardware_pio)
 
+# --- BUTTON ---
+target_sources(seckey PRIVATE src/platform/button.c)
